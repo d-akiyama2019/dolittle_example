@@ -3,6 +3,7 @@
 ## 参考資料 
 - [オンライン版ドリトル](https://jsdolittle.eplang.jp/djs)
 - [text->hex](https://hogehoge.tk/tool/)
+- [教育用プログラミング言語「ドリトル」情報ページ](https://dolittle.eplang.jp/)
 
 ## 作ったプログラム
 
@@ -355,7 +356,7 @@
 かめた！消える。
 ```
 
-- [マンデルブロ集合](https://jsdolittle.eplang.jp/djs/?src=0d0a)
+- [マンデルブロ集合](https://jsdolittle.eplang.jp/djs/)
 
 ```
 // 複素数オブジェクトの作成
@@ -404,4 +405,13 @@ z = 複素数！作る。
 」！400　繰り返す。」！400　繰り返す。
 
 かめた！消える。
+```
+
+- [加速度センサ](https://jsdolittle.eplang.jp/djs/)
+
+```
+表示＝ラベル！作る。
+タイマー！作る　60　時間
+「表示！（加速度センサ！左右の加速度？）書く。」
+実行。
 ```
